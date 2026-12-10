@@ -1,0 +1,6 @@
+CREATE TABLE IF NOT EXISTS items (
+    id    BIGSERIAL PRIMARY KEY,
+    name  TEXT NOT NULL,
+    qty   INT NOT NULL DEFAULT 0,
+    price BIGINT NOT NULL
+);

@@ -1,1 +1,4 @@
 .env
+/vendor
+/cover.out
+/cover.html

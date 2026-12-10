@@ -1,0 +1,1 @@
+ALTER TABLE processed_orders ADD COLUMN applied BOOLEAN NOT NULL DEFAULT TRUE;
